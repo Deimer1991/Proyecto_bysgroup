@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Empresa Servicios Temporales</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+  <div class="flex min-h-screen">
+
+    <!-- Sidebar -->
+    <aside class="w-64 bg-blue-900 text-white hidden md:flex flex-col justify-between p-4">
+      <div>
+        <h2 class="text-2xl font-bold mb-6">Servicios Temporales</h2>
+        <nav class="space-y-3">
+          <a href="#" class="block hover:bg-blue-800 p-2 rounded">Inicio</a>
+          <a href="#" class="block hover:bg-blue-800 p-2 rounded">Empleados</a>
+          <a href="#" class="block hover:bg-blue-800 p-2 rounded">Asignaciones</a>
+          <a href="#" class="block hover:bg-blue-800 p-2 rounded">Clientes</a>
+          <a href="#" class="block hover:bg-blue-800 p-2 rounded">Reportes</a>
+        </nav>
+      </div>
+      <div class="text-sm">© 2025 Servicios Temporales</div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col">
+
+      <!-- Header -->
+      <header class="bg-white shadow px-6 py-4 flex justify-between items-center">
+        <h1 class="text-xl font-semibold text-blue-900">Dashboard Principal</h1>
+        <div class="flex items-center space-x-4">
+          <span>Admin</span>
+          <img src="https://i.pravatar.cc/40" class="w-10 h-10 rounded-full" alt="Avatar" />
+        </div>
+      </header>
+
+      <!-- Content -->
+      <main class="p-6 grid gap-6 grid-cols-1 md:grid-cols-3">
+        <div class="bg-white rounded-2xl shadow p-4 border-l-4 border-blue-900">
+          <h2 class="text-lg font-semibold">Empleados Registrados</h2>
+          <p class="text-3xl mt-2 text-blue-900">248</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-4 border-l-4 border-red-700">
+          <h2 class="text-lg font-semibold">Asignaciones Activas</h2>
+          <p class="text-3xl mt-2 text-red-700">57</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-4 border-l-4 border-blue-500">
+          <h2 class="text-lg font-semibold">Clientes Vinculados</h2>
+          <p class="text-3xl mt-2 text-blue-500">32</p>
+        </div>
+      </main>
+
+    </div>
+  </div>
+</body>
+</html>
